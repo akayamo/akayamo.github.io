@@ -1,0 +1,5 @@
+{
+  "_help": "Lowest Asil version that may still be used. Leave empty for optional updates only. To force an important update, put the last bad version + 1, e.g. \"1.1.1\": phones below it see the update notice without a Later button. Read by the app on open (data/AppUpdate.kt, UI/UpdateNotice.swift).",
+  "min_android": "",
+  "min_ios": ""
+}
