@@ -1,7 +1,7 @@
 # Static site generator for akayamo.github.io. Run from the repo root: python3 _build/build.py
 import os, sys, html
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from content import UI, AKAYAMO, ASIL, PRIVACY, SUPPORT, TERMS, DATE
+from content import UI, AKAYAMO, ASIL, PRIVACY, SUPPORT, TERMS, DONATE, DATE
 
 LANGS = ["en", "ar", "fr"]
 NAMES = {"en": "English", "ar": "العربية", "fr": "Français"}
@@ -25,6 +25,7 @@ a{color:var(--acc)}h1{font-size:2rem;line-height:1.25;margin:1em 0 .3em}h2{font-
 .card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px 18px}.card h3{margin:.1em 0 .2em;font-size:1.02rem;color:var(--acc)}.card p{margin:0;font-size:.95rem;color:var(--mut)}
 a.card{display:flex;gap:16px;align-items:center;text-decoration:none;color:var(--fg)}a.card img{width:64px;height:64px;border-radius:15px}
 .note{background:var(--card);border-inline-start:4px solid var(--gold);border-radius:10px;padding:10px 16px;margin:18px 0}
+.btn{display:inline-block;background:linear-gradient(135deg,#f6da8b,#d9a441,#c48e2a);color:#0e3f3a;font-weight:800;text-decoration:none;border-radius:99px;padding:10px 26px}
 .meta{color:var(--mut);font-size:14px}ul{padding-inline-start:1.3em}li{margin:.35em 0}
 footer{border-top:1px solid var(--bd);margin-top:44px;color:var(--mut);font-size:14px}footer .wrap{padding-top:18px;padding-bottom:36px}footer a{margin-inline-end:14px}"""
 
@@ -69,7 +70,7 @@ def sections(lst):
     h = ""
     for head, paras in lst:
         if head: h += f"<h2>{esc(head)}</h2>"
-        for p in paras: h += p if p.startswith("<ul>") else f"<p>{p}</p>"
+        for p in paras: h += p if p.startswith(("<ul>", "<p>")) else f"<p>{p}</p>"
     return h
 
 for lang in LANGS:
@@ -82,7 +83,8 @@ for lang in LANGS:
     out(url("", lang), page(lang, "", "", "Akayamo", a["tag"], body, "Akayamo", "/asil/icon.png", [("", url("", lang), u["home"])]))
 
     nav = [("", url("asil", lang), s["name"]), ("privacy", url("asil", lang, "privacy"), u["privacy"]),
-           ("support", url("asil", lang, "support"), u["support"]), ("terms", url("asil", lang, "terms"), u["terms"])]
+           ("support", url("asil", lang, "support"), u["support"]), ("terms", url("asil", lang, "terms"), u["terms"]),
+           ("donate", url("asil", lang, "donate"), u["donate"])]
     mk = lambda pg, title, desc, body: out(url("asil", lang, pg), page(lang, "asil", pg, title, desc, body, s["name"], "/asil/icon.png", nav))
     # Asil landing
     feats = "".join(f'<div class="card"><h3>{esc(t)}</h3><p>{esc(d)}</p></div>' for t, d in s["features"])
@@ -93,9 +95,9 @@ for lang in LANGS:
             f'<h2>{esc(s["priv_h"])}</h2><p>{esc(s["priv"])} <a href="{url("asil", lang, "privacy")}">{esc(u["privacy"])}</a></p>'
             f'<p class="meta">{esc(u["dev"])}</p>')
     mk("", s["full"], s["tag"], body)
-    for pg, data in (("privacy", PRIVACY), ("support", SUPPORT), ("terms", TERMS)):
+    for pg, data in (("privacy", PRIVACY), ("support", SUPPORT), ("terms", TERMS), ("donate", DONATE)):
         t, lst = data[lang]
-        meta = f'<p class="meta">{esc(s["full"])} · {esc(u["updated"])}: {DATE[lang]}</p>' if pg != "support" else f'<p class="meta">{esc(s["full"])}</p>'
+        meta = f'<p class="meta">{esc(s["full"])} · {esc(u["updated"])}: {DATE[lang]}</p>' if pg in ("privacy", "terms") else f'<p class="meta">{esc(s["full"])}</p>'
         mk(pg, f'{t} · {s["name"]}', f'{t} · {s["full"]}', f"<h1>{esc(t)}</h1>{meta}{sections(lst)}")
 
 # 404

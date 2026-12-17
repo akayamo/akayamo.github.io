@@ -1,18 +1,18 @@
 # -*- coding: utf-8 -*-
 # All page texts. Edit here, then run: python3 _build/build.py
 EMAIL = "akayamocom@gmail.com"
-DATE = {"en": "4 December 2026", "fr": "4 décembre 2026", "ar": "4 ديسمبر 2026"}
+DATE = {"en": "17 December 2026", "fr": "17 décembre 2026", "ar": "17 ديسمبر 2026"}
 
 UI = {
  "en": {"dir": "ltr", "home": "Home", "privacy": "Privacy", "support": "Support", "terms": "Terms",
         "updated": "Last updated", "apps": "Our apps", "more": "Learn more", "soon": "Coming soon to Google Play and the App Store.",
-        "dev": "Developed by Akayamo", "rights": "All rights reserved"},
+        "dev": "Developed by Akayamo", "rights": "All rights reserved", "donate": "Donate"},
  "fr": {"dir": "ltr", "home": "Accueil", "privacy": "Confidentialité", "support": "Assistance", "terms": "Conditions",
         "updated": "Dernière mise à jour", "apps": "Nos applications", "more": "En savoir plus", "soon": "Bientôt sur Google Play et l’App Store.",
-        "dev": "Développé par Akayamo", "rights": "Tous droits réservés"},
+        "dev": "Développé par Akayamo", "rights": "Tous droits réservés", "donate": "Faire un don"},
  "ar": {"dir": "rtl", "home": "الرئيسية", "privacy": "الخصوصية", "support": "الدعم", "terms": "الشروط",
         "updated": "آخر تحديث", "apps": "تطبيقاتنا", "more": "اعرف المزيد", "soon": "قريباً على Google Play وApp Store.",
-        "dev": "تطوير Akayamo", "rights": "جميع الحقوق محفوظة"},
+        "dev": "تطوير Akayamo", "rights": "جميع الحقوق محفوظة", "donate": "تبرّع"},
 }
 
 AKAYAMO = {
@@ -99,7 +99,7 @@ ASIL = {
  },
 }
 
-# Privacy policy: list of (heading, [paragraphs]). Facts checked against the app code (v1.0.8).
+# Privacy policy: list of (heading, [paragraphs]). Facts checked against the app code (v1.1.1).
 PRIVACY = {
  "en": ("Privacy Policy", [
   ("In short", [
@@ -114,14 +114,14 @@ PRIVACY = {
    "<li><b>Maps:</b> map images are downloaded from OpenStreetMap on Android and from Apple Maps on iPhone, for the area shown on screen.</li>"
    "<li><b>Zakat prices:</b> today’s gold and silver prices are downloaded from a public exchange-rate file (currency-api, served by jsDelivr and Cloudflare). Only the currency you chose is requested; no position is sent.</li>"
    "<li><b>New version check:</b> when Asil opens, it asks Google Play (Android) or the App Store (iPhone) whether a newer version exists, and reads a small public file on this site (akayamo.github.io/asil/update.json). Nothing about you is sent.</li>"
-   "<li><b>Donations:</b> the donate button opens Ko-fi (or, where offered on iPhone, Apple’s in-app purchase).</li></ul>",
+   "<li><b>Tips:</b> the donate button in the app opens the payment sheet of Google Play (Android) or the App Store (iPhone).</li></ul>",
    "Like any internet request, these services see your IP address. No name, identifier or other personal data is sent. Their own privacy policies apply."]),
   ("Notifications", [
    "The adhan and reminders are scheduled on the phone itself. No notification goes through a server."]),
   ("Backups", [
    "A backup is a file you save yourself, wherever you choose. Asil never uploads it. Your phone’s own system backup (Google or iCloud) may include the app’s data in your personal account, as for any app."]),
   ("Donations", [
-   "Donations are voluntary and unlock nothing. They are handled by Ko-fi, or by Apple on iPhone where tips are offered in the app. Asil and Akayamo receive no card or bank details."]),
+   "Donations are voluntary and unlock nothing. In the app they are paid through Google Play or the App Store; on this website, through Ko-fi. Asil and Akayamo receive no card or bank details, and those services’ own privacy policies apply."]),
   ("Permissions", [
    "<ul><li><b>Location (optional):</b> your city and the Qibla, on the phone only.</li>"
    "<li><b>Notifications:</b> the adhan and reminders.</li>"
@@ -150,14 +150,14 @@ PRIVACY = {
    "<li><b>Cartes :</b> les images de carte sont téléchargées depuis OpenStreetMap sur Android et Apple Plans sur iPhone, pour la zone affichée.</li>"
    "<li><b>Cours de la zakat :</b> le cours du jour de l’or et de l’argent est téléchargé depuis un fichier public de taux de change (currency-api, servi par jsDelivr et Cloudflare). Seule la devise choisie est demandée ; aucune position n’est envoyée.</li>"
    "<li><b>Nouvelle version :</b> à l’ouverture, Asil demande à Google Play (Android) ou à l’App Store (iPhone) s’il existe une version plus récente, et lit un petit fichier public de ce site (akayamo.github.io/asil/update.json). Rien vous concernant n’est envoyé.</li>"
-   "<li><b>Dons :</b> le bouton de don ouvre Ko-fi (ou, lorsqu’il est proposé sur iPhone, l’achat intégré d’Apple).</li></ul>",
+   "<li><b>Dons :</b> le bouton de don de l’application ouvre la fenêtre de paiement de Google Play (Android) ou de l’App Store (iPhone).</li></ul>",
    "Comme pour toute requête internet, ces services voient votre adresse IP. Aucun nom, identifiant ou autre donnée personnelle n’est envoyé. Leurs propres politiques de confidentialité s’appliquent."]),
   ("Notifications", [
    "L’adhan et les rappels sont programmés sur le téléphone lui-même. Aucune notification ne passe par un serveur."]),
   ("Sauvegardes", [
    "Une sauvegarde est un fichier que vous enregistrez vous-même, où vous voulez. Asil ne l’envoie jamais. La sauvegarde système de votre téléphone (Google ou iCloud) peut inclure les données de l’application dans votre compte personnel, comme pour toute application."]),
   ("Dons", [
-   "Les dons sont volontaires et ne débloquent rien. Ils sont traités par Ko-fi, ou par Apple sur iPhone lorsque des pourboires sont proposés dans l’application. Asil et Akayamo ne reçoivent aucune donnée bancaire."]),
+   "Les dons sont volontaires et ne débloquent rien. Dans l’application, ils sont payés via Google Play ou l’App Store ; sur ce site, via Ko-fi. Asil et Akayamo ne reçoivent aucune donnée bancaire, et les politiques de confidentialité de ces services s’appliquent."]),
   ("Autorisations", [
    "<ul><li><b>Localisation (facultative) :</b> votre ville et la qibla, sur le téléphone uniquement.</li>"
    "<li><b>Notifications :</b> l’adhan et les rappels.</li>"
@@ -186,14 +186,14 @@ PRIVACY = {
    "<li><b>الخرائط:</b> تُنزَّل صور الخريطة من OpenStreetMap على Android ومن Apple Maps على iPhone، للمنطقة المعروضة على الشاشة.</li>"
    "<li><b>أسعار الزكاة:</b> يُنزَّل سعر الذهب والفضة لليوم من ملف عام لأسعار الصرف (currency-api عبر jsDelivr وCloudflare). يُطلب فقط سعر العملة التي اخترتها، ولا يُرسل أي موقع.</li>"
    "<li><b>التحقق من وجود نسخة جديدة:</b> عند فتح أصيل يسأل Google Play (أندرويد) أو App Store (آيفون) عن وجود نسخة أحدث، ويقرأ ملفًا عامًا صغيرًا على هذا الموقع (akayamo.github.io/asil/update.json). لا يُرسل أي شيء عنك.</li>"
-   "<li><b>التبرع:</b> زر التبرع يفتح Ko-fi (أو الشراء داخل التطبيق من Apple حيث يُعرض على iPhone).</li></ul>",
+   "<li><b>التبرع:</b> زر التبرع في التطبيق يفتح نافذة الدفع الخاصة بـ Google Play (أندرويد) أو App Store (آيفون).</li></ul>",
    "كما في أي اتصال بالإنترنت، ترى هذه الخدمات عنوان IP الخاص بك. لا يُرسل أي اسم أو معرّف أو بيان شخصي آخر، وتسري عليها سياسات الخصوصية الخاصة بها."]),
   ("الإشعارات", [
    "الأذان والتذكيرات مبرمجة على الهاتف نفسه، ولا يمر أي إشعار عبر خادم."]),
   ("النسخ الاحتياطي", [
    "النسخة الاحتياطية ملف تحفظه بنفسك حيث تشاء، ولا يرفعه أصيل إلى أي مكان. وقد يشمل النسخ الاحتياطي التلقائي لنظام هاتفك (Google أو iCloud) بيانات التطبيق في حسابك الشخصي، كما في أي تطبيق."]),
   ("التبرعات", [
-   "التبرعات اختيارية ولا تفتح أي ميزة. تتم عبر Ko-fi، أو عبر Apple على iPhone حيث تُعرض داخل التطبيق. لا يصل إلى أصيل ولا إلى Akayamo أي بيان بنكي أو بيانات بطاقة."]),
+   "التبرعات اختيارية ولا تفتح أي ميزة. داخل التطبيق تتم عبر Google Play أو App Store، وعلى هذا الموقع عبر Ko-fi. لا يصل إلى أصيل ولا إلى Akayamo أي بيان بنكي أو بيانات بطاقة، وتسري سياسات الخصوصية الخاصة بتلك الخدمات."]),
   ("الأذونات", [
    "<ul><li><b>الموقع (اختياري):</b> لتحديد مدينتك والقبلة، على الهاتف فقط.</li>"
    "<li><b>الإشعارات:</b> الأذان والتذكيرات.</li>"
@@ -253,7 +253,7 @@ TERMS = {
    "Asil is free, with no ads and no subscription. It is provided as is, without any warranty.",
    "Prayer times are calculated from astronomical formulas and the method you choose. When in doubt, check them with your local mosque.",
    "The religious content comes from the sources listed in the app. It helps learning and remembrance but does not replace a qualified scholar, and the schools of thought may differ. Translations are not official.",
-   "Donations are voluntary, unlock nothing and are handled by Ko-fi, or by Apple on iPhone where tips are offered in the app.",
+   "Donations are voluntary and unlock nothing. In the app they are handled by Google Play or the App Store; on this website, by Ko-fi.",
    "Akayamo is not liable for any loss arising from the use of the app, such as an adhan blocked by the phone’s settings.",
    "Using the app means you accept these terms. They may change with new versions of the app; the current version is always on this page.",
    f"Contact: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>"]),
@@ -263,7 +263,7 @@ TERMS = {
    "Asil est gratuit, sans publicité ni abonnement. Il est fourni tel quel, sans aucune garantie.",
    "Les horaires sont calculés par des formules astronomiques et la méthode que vous choisissez. En cas de doute, vérifiez auprès de votre mosquée.",
    "Le contenu religieux provient des sources citées dans l’application. Il aide à apprendre et à se rappeler d’Allah mais ne remplace pas un savant qualifié, et les écoles peuvent diverger. Les traductions ne sont pas officielles.",
-   "Les dons sont volontaires, ne débloquent rien et sont traités par Ko-fi, ou par Apple sur iPhone lorsque des pourboires sont proposés dans l’application.",
+   "Les dons sont volontaires et ne débloquent rien. Dans l’application, ils sont traités par Google Play ou l’App Store ; sur ce site, par Ko-fi.",
    "Akayamo n’est pas responsable des dommages liés à l’usage de l’application, comme un adhan bloqué par les réglages du téléphone.",
    "Utiliser l’application vaut acceptation de ces conditions, qui peuvent évoluer avec les nouvelles versions ; la version en vigueur est toujours sur cette page.",
    f"Contact : <a href=\"mailto:{EMAIL}\">{EMAIL}</a>"]),
@@ -273,9 +273,40 @@ TERMS = {
    "أصيل مجاني، بلا إعلانات ولا اشتراك. يُقدَّم كما هو دون أي ضمان.",
    "تُحسب مواقيت الصلاة بمعادلات فلكية وبالطريقة التي تختارها. عند الشك تحقّق منها مع مسجدك.",
    "المحتوى الديني مأخوذ من المصادر المذكورة في التطبيق. هو عون على التعلّم والذكر ولا يغني عن عالم مؤهل، وقد تختلف المذاهب. والترجمات غير رسمية.",
-   "التبرعات اختيارية، لا تفتح أي ميزة، وتتم عبر Ko-fi، أو عبر Apple على iPhone حيث تُعرض داخل التطبيق.",
+   "التبرعات اختيارية ولا تفتح أي ميزة. داخل التطبيق تتم عبر Google Play أو App Store، وعلى هذا الموقع عبر Ko-fi.",
    "لا تتحمل Akayamo مسؤولية أي ضرر ناتج عن استعمال التطبيق، كأذان منعته إعدادات الهاتف.",
    "استعمالك للتطبيق قبولٌ لهذه الشروط، وقد تتغير مع الإصدارات الجديدة، والنسخة السارية موجودة دائماً في هذه الصفحة.",
    f"للتواصل: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>"]),
+ ]),
+}
+
+KOFI = "https://ko-fi.com/akayamo"
+
+# Donation page (Ko-fi). Lives on the website only: the app itself never links to a payment method other than
+# Google Play / App Store (Play payments policy, App Store 3.1.1).
+DONATE = {
+ "en": ("Support Asil", [
+  ("", [
+   "Asil is free, with no ads and no subscription, and it will stay that way. It is built and maintained by Akayamo, an independent developer.",
+   "If the app helps you and you wish to support its development (new features, translations, content review), you can make a voluntary donation through Ko-fi, by card or PayPal.",
+   f"<p><a class=\"btn\" href=\"{KOFI}\" target=\"_blank\" rel=\"noopener\">Donate with Ko-fi</a></p>",
+   "A donation is voluntary and unlocks nothing: every feature of Asil is free for everyone. Ko-fi handles the payment; Akayamo receives no card or bank details.",
+   "May Allah reward you for your support."]),
+ ]),
+ "fr": ("Soutenir Asil", [
+  ("", [
+   "Asil est gratuit, sans publicité ni abonnement, et le restera. Il est conçu et maintenu par Akayamo, développeur indépendant.",
+   "Si l’application vous aide et que vous souhaitez soutenir son développement (nouvelles fonctions, traductions, relecture des contenus), vous pouvez faire un don volontaire via Ko-fi, par carte ou PayPal.",
+   f"<p><a class=\"btn\" href=\"{KOFI}\" target=\"_blank\" rel=\"noopener\">Faire un don avec Ko-fi</a></p>",
+   "Un don est volontaire et ne débloque rien : toutes les fonctions d’Asil sont gratuites pour tous. Ko-fi traite le paiement ; Akayamo ne reçoit aucune donnée bancaire.",
+   "Qu’Allah vous récompense pour votre soutien."]),
+ ]),
+ "ar": ("ادعم أصيل", [
+  ("", [
+   "أصيل مجاني، بلا إعلانات ولا اشتراك، وسيبقى كذلك. يصمّمه ويطوّره Akayamo، وهو مطوّر مستقل.",
+   "إن كان التطبيق يفيدك وأحببت دعم تطويره (ميزات جديدة، ترجمات، مراجعة المحتوى)، يمكنك التبرع تطوعاً عبر Ko-fi بالبطاقة أو PayPal.",
+   f"<p><a class=\"btn\" href=\"{KOFI}\" target=\"_blank\" rel=\"noopener\">تبرّع عبر Ko-fi</a></p>",
+   "التبرع اختياري ولا يفتح أي ميزة: كل ميزات أصيل مجانية للجميع. تتولى Ko-fi عملية الدفع، ولا يصل إلى Akayamo أي بيان بنكي أو بيانات بطاقة.",
+   "جزاك الله خيراً على دعمك."]),
  ]),
 }
