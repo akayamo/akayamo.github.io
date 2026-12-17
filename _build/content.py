@@ -113,6 +113,7 @@ PRIVACY = {
    "<ul><li><b>Nearby mosques:</b> the app sends a position rounded to about 110 metres to public OpenStreetMap services (Overpass API servers and Photon by Komoot) to find mosques around it. The atlas built into the app works without any connection.</li>"
    "<li><b>Maps:</b> map images are downloaded from OpenStreetMap on Android and from Apple Maps on iPhone, for the area shown on screen.</li>"
    "<li><b>Zakat prices:</b> today’s gold and silver prices are downloaded from a public exchange-rate file (currency-api, served by jsDelivr and Cloudflare). Only the currency you chose is requested; no position is sent.</li>"
+   "<li><b>New version check:</b> when Asil opens, it asks Google Play (Android) or the App Store (iPhone) whether a newer version exists, and reads a small public file on this site (akayamo.github.io/asil/update.json). Nothing about you is sent.</li>"
    "<li><b>Donations:</b> the donate button opens Ko-fi (or, where offered on iPhone, Apple’s in-app purchase).</li></ul>",
    "Like any internet request, these services see your IP address. No name, identifier or other personal data is sent. Their own privacy policies apply."]),
   ("Notifications", [
@@ -148,6 +149,7 @@ PRIVACY = {
    "<ul><li><b>Mosquées à proximité :</b> l’application envoie une position arrondie à environ 110 mètres aux services publics d’OpenStreetMap (serveurs Overpass API et Photon de Komoot) pour trouver les mosquées alentour. L’atlas intégré fonctionne sans connexion.</li>"
    "<li><b>Cartes :</b> les images de carte sont téléchargées depuis OpenStreetMap sur Android et Apple Plans sur iPhone, pour la zone affichée.</li>"
    "<li><b>Cours de la zakat :</b> le cours du jour de l’or et de l’argent est téléchargé depuis un fichier public de taux de change (currency-api, servi par jsDelivr et Cloudflare). Seule la devise choisie est demandée ; aucune position n’est envoyée.</li>"
+   "<li><b>Nouvelle version :</b> à l’ouverture, Asil demande à Google Play (Android) ou à l’App Store (iPhone) s’il existe une version plus récente, et lit un petit fichier public de ce site (akayamo.github.io/asil/update.json). Rien vous concernant n’est envoyé.</li>"
    "<li><b>Dons :</b> le bouton de don ouvre Ko-fi (ou, lorsqu’il est proposé sur iPhone, l’achat intégré d’Apple).</li></ul>",
    "Comme pour toute requête internet, ces services voient votre adresse IP. Aucun nom, identifiant ou autre donnée personnelle n’est envoyé. Leurs propres politiques de confidentialité s’appliquent."]),
   ("Notifications", [
@@ -183,6 +185,7 @@ PRIVACY = {
    "<ul><li><b>المساجد القريبة:</b> يرسل التطبيق موقعاً مقرّباً إلى نحو 110 أمتار إلى خدمات OpenStreetMap العامة (خوادم Overpass API وخدمة Photon من Komoot) للبحث عن المساجد حوله. أما الأطلس المدمج في التطبيق فيعمل دون اتصال.</li>"
    "<li><b>الخرائط:</b> تُنزَّل صور الخريطة من OpenStreetMap على Android ومن Apple Maps على iPhone، للمنطقة المعروضة على الشاشة.</li>"
    "<li><b>أسعار الزكاة:</b> يُنزَّل سعر الذهب والفضة لليوم من ملف عام لأسعار الصرف (currency-api عبر jsDelivr وCloudflare). يُطلب فقط سعر العملة التي اخترتها، ولا يُرسل أي موقع.</li>"
+   "<li><b>التحقق من وجود نسخة جديدة:</b> عند فتح أصيل يسأل Google Play (أندرويد) أو App Store (آيفون) عن وجود نسخة أحدث، ويقرأ ملفًا عامًا صغيرًا على هذا الموقع (akayamo.github.io/asil/update.json). لا يُرسل أي شيء عنك.</li>"
    "<li><b>التبرع:</b> زر التبرع يفتح Ko-fi (أو الشراء داخل التطبيق من Apple حيث يُعرض على iPhone).</li></ul>",
    "كما في أي اتصال بالإنترنت، ترى هذه الخدمات عنوان IP الخاص بك. لا يُرسل أي اسم أو معرّف أو بيان شخصي آخر، وتسري عليها سياسات الخصوصية الخاصة بها."]),
   ("الإشعارات", [
