@@ -16,6 +16,7 @@ header{border-bottom:1px solid var(--bd)}header .wrap{display:flex;align-items:c
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.1rem;color:var(--fg);text-decoration:none;margin-inline-end:auto}
 .brand img{width:34px;height:34px;border-radius:9px}
 nav{display:flex;flex-wrap:wrap;gap:2px 16px;flex-basis:100%;min-width:0}nav a{white-space:nowrap;text-decoration:none;font-weight:600;color:var(--acc)}nav a.on{color:var(--fg)}
+nav a.give{color:#1d2b33;background:linear-gradient(135deg,#ffffff 0%,#d9dee3 35%,#aeb6bf 60%,#eef1f4 100%);border:1px solid #9aa3ad;border-radius:99px;padding:0 14px;box-shadow:0 1px 4px rgba(0,0,0,.18),inset 0 1px 0 #fff}nav a.give.on{outline:2px solid var(--acc);outline-offset:1px}
 .lang{font-size:14px}.lang a{margin-inline-start:10px;color:var(--mut);text-decoration:none}.lang a.on{color:var(--fg);font-weight:700}
 a{color:var(--acc)}h1{font-size:2rem;line-height:1.25;margin:1em 0 .3em}h2{font-size:1.2rem;margin:1.6em 0 .3em;color:var(--acc)}
 .hero{display:flex;gap:22px;align-items:center;margin:34px 0 10px;flex-wrap:wrap}.hero img{width:112px;height:112px;border-radius:26px;box-shadow:0 6px 24px rgba(0,0,0,.18)}
@@ -50,7 +51,7 @@ def page(lang, section, pg, title, desc, body, brand, icon, nav):
     u = UI[lang]
     langs = "".join(f'<a href="{url(section, l, pg)}" hreflang="{l}" lang="{l}"{" class=on" if l == lang else ""} onclick="try{{localStorage.setItem(\'lang\',\'{l}\')}}catch(e){{}}">{NAMES[l]}</a>' for l in LANGS)
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="https://akayamo.github.io{url(section, l, pg)}">' for l in LANGS)
-    navh = "".join(f'<a href="{h}"{" class=on" if k == pg else ""}>{esc(t)}</a>' for k, h, t in nav)
+    navh = "".join(f'<a href="{h}" class="{"on " if k == pg else ""}{"give" if k == "donate" else ""}">{esc(t)}</a>' for k, h, t in nav)
     redir = REDIRECT % url(section, "{l}", pg) if lang == "en" else ""
     foot_links = "".join(f'<a href="{h}">{esc(t)}</a>' for k, h, t in nav if k)
     return f"""<!doctype html>
