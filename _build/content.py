@@ -1,18 +1,18 @@
 # -*- coding: utf-8 -*-
 # All page texts. Edit here, then run: python3 _build/build.py
 EMAIL = "akayamocom@gmail.com"
-DATE = {"en": "4 December 2026", "fr": "4 décembre 2026", "ar": "4 ديسمبر 2026"}
+DATE = {"en": "17 December 2026", "fr": "17 décembre 2026", "ar": "17 ديسمبر 2026"}
 
 UI = {
  "en": {"dir": "ltr", "home": "Home", "privacy": "Privacy", "support": "Support", "terms": "Terms",
         "updated": "Last updated", "apps": "Our apps", "more": "Learn more", "soon": "Coming soon to Google Play and the App Store.",
-        "dev": "Developed by Akayamo", "rights": "All rights reserved"},
+        "dev": "Developed by Akayamo", "rights": "All rights reserved", "donate": "Donate"},
  "fr": {"dir": "ltr", "home": "Accueil", "privacy": "Confidentialité", "support": "Assistance", "terms": "Conditions",
         "updated": "Dernière mise à jour", "apps": "Nos applications", "more": "En savoir plus", "soon": "Bientôt sur Google Play et l’App Store.",
-        "dev": "Développé par Akayamo", "rights": "Tous droits réservés"},
+        "dev": "Développé par Akayamo", "rights": "Tous droits réservés", "donate": "Faire un don"},
  "ar": {"dir": "rtl", "home": "الرئيسية", "privacy": "الخصوصية", "support": "الدعم", "terms": "الشروط",
         "updated": "آخر تحديث", "apps": "تطبيقاتنا", "more": "اعرف المزيد", "soon": "قريباً على Google Play وApp Store.",
-        "dev": "تطوير Akayamo", "rights": "جميع الحقوق محفوظة"},
+        "dev": "تطوير Akayamo", "rights": "جميع الحقوق محفوظة", "donate": "تبرّع"},
 }
 
 AKAYAMO = {
@@ -35,18 +35,39 @@ ASIL = {
   "intro": "Asil brings together in one calm, careful app what a Muslim needs every day: accurate prayer times with the adhan, the Qibla, the Mushaf, adhkar and duas, and clear guides for worship, across the schools of thought. Everything is computed on your phone, and your data stays there.",
   "feat_h": "What you will find in Asil",
   "features": [
-   ("Prayer times and adhan", "Every calculation method and Asr school, adjustable minute by minute, with adhan sounds, reminders, and a check that tells you what is blocking the adhan on your phone."),
-   ("Qibla", "Compass and map toward the Kaaba, worked out on the phone."),
-   ("The Noble Qur’an", "Mushaf page layout, several riwayat (Hafs, Warsh and others), translations in many languages, tafsir, bookmarks and a khatma plan."),
-   ("Adhkar and duas", "Morning and evening adhkar, after prayer, before sleep and more, with counters and reminders."),
-   ("Hadith", "Collections with search, favourites, and your own list of short hadith to learn."),
-   ("Wudu and prayer guide", "Step by step, with the differences between the schools of thought."),
-   ("Hajj and Umrah", "The rites day by day, the duas, and the holy places."),
-   ("Fasting and Ramadan", "Your fasting plan, voluntary fasts, suhoor and iftar times."),
-   ("Hijri calendar", "Islamic months and events, with moon-sighting confirmation."),
-   ("Zakat", "A clear guide and a calculator using today’s gold and silver prices."),
-   ("Nearby mosques", "A built-in atlas of about 130,000 mosques that works offline, completed by OpenStreetMap."),
-   ("More", "Prayer tracker, 99 Names of Allah, prophets’ stories, tasbih, menstruation mode, widgets, backup and restore, and 35 languages."),
+   ('Prayer times', '26 calculation methods, chosen automatically for your country, Hanafi or majority Asr, and each prayer adjustable minute by minute.'),
+   ('Adhan', 'Several muezzin voices and a special Fajr adhan, shown full screen on the lock screen, with the duas after the adhan.'),
+   ('Adhan check', 'Tells you what is blocking the adhan on your phone (notifications, alarms, battery saving, Do Not Disturb) and how to fix it.'),
+   ('Reminders and silent mode', 'A reminder before each prayer, and the phone put on silent during the prayer if you wish.'),
+   ('Live countdown', 'The time left to the next prayer, to the second, on the home screen.'),
+   ('Monthly timetable', 'The prayer times of the whole month, to view or save as a PDF.'),
+   ('Prayer tracker', 'Mark each prayer as prayed, in congregation or at the mosque, with joining of prayers for travellers.'),
+   ('Travel advice', 'When you are away from home, Asil reminds you of shortening and joining prayers according to the schools.'),
+   ('Qibla', 'Compass and map toward the Kaaba, worked out on the phone.'),
+   ('The Mushaf', 'The Qur’an in its page layout, in several riwayat: Hafs, Warsh and others.'),
+   ('Qur’an translations', 'Translations in many languages and word-by-word meaning.'),
+   ('Tafsir', 'Several tafsir books in Arabic and other languages, verse by verse.'),
+   ('Tajweed', 'Tajweed colours with their key.'),
+   ('Bookmarks and khatma', 'Save your place, and a khatma plan that counts your daily portion.'),
+   ('Adhkar', 'Morning and evening, after prayer, before sleep and many more, with counters, reminders and Hisn al-Muslim.'),
+   ('Duas', 'The Rabbana duas of the Qur’an and duas for every occasion.'),
+   ('Hadith', 'Hadith collections with search, favourites and your own list of short hadith to learn.'),
+   ('The 99 Names of Allah', 'Each Name with its meaning, on beautiful cards.'),
+   ('Stories of the prophets', 'The prophets’ stories in 27 languages, chapter by chapter.'),
+   ('Wudu and prayer guide', 'Step by step with pictures, and the differences between the schools of thought.'),
+   ('Hajj and Umrah', 'The rites day by day, the duas, the miqat and the holy places with photos.'),
+   ('Fasting and Ramadan', 'Your fasting plan, voluntary fasts, and suhoor and iftar times.'),
+   ('Hijri calendar', 'The year month by month, the Islamic occasions, every Arabic naming of the months, and moon-sighting confirmation.'),
+   ('Date converter', 'From Hijri to Gregorian and back.'),
+   ('Zakat', 'A clear guide and a calculator using today’s gold and silver prices.'),
+   ('Nearby mosques', 'A built-in atlas of about 130,000 mosques that works offline, on a map, completed by OpenStreetMap.'),
+   ('Tasbih', 'A counter for dhikr, which can also count with the volume keys.'),
+   ('Menstruation mode', 'Pauses prayer reminders and tracking during menstruation, with its guide.'),
+   ('Widgets', '8 home-screen widgets: next prayer, the day, Hijri date, fasting, tasbih, mosque, adhkar and more, plus a quick settings tile.'),
+   ('Looks and seasons', 'Several looks for the app, and themes that change by themselves for Ramadan, the Eids and other blessed days.'),
+   ('36 languages', 'Change the language from any page and stay on the same page.'),
+   ('Text size', 'One text size for the Qur’an, adhkar, hadith and stories, easy to enlarge.'),
+   ('Backup and restore', 'Save your data to a file and restore it on a new phone, Android or iPhone.'),
   ],
   "priv_h": "Private by design",
   "priv": "No account, no advertising, no analytics. Prayer times and the Qibla are computed on your phone, and your settings and prayer log never leave it.",
@@ -58,18 +79,39 @@ ASIL = {
   "intro": "Asil réunit dans une application sobre et soignée ce dont un musulman a besoin chaque jour : des horaires de prière précis avec l’adhan, la qibla, le Mushaf, les adhkar et les invocations, et des guides clairs pour l’adoration, selon les différentes écoles. Tout est calculé sur votre téléphone, et vos données y restent.",
   "feat_h": "Ce que vous trouverez dans Asil",
   "features": [
-   ("Horaires de prière et adhan", "Toutes les méthodes de calcul et écoles pour Asr, réglables à la minute, avec sons d’adhan, rappels et une vérification qui indique ce qui bloque l’adhan sur votre téléphone."),
-   ("Qibla", "Boussole et carte vers la Kaaba, calculées sur le téléphone."),
-   ("Le Noble Coran", "Mise en page du Mushaf, plusieurs lectures (Hafs, Warsh et d’autres), traductions dans de nombreuses langues, tafsir, signets et plan de khatma."),
-   ("Adhkar et invocations", "Adhkar du matin et du soir, après la prière, avant le sommeil et plus, avec compteurs et rappels."),
-   ("Hadith", "Recueils avec recherche, favoris et votre propre liste de hadiths courts à apprendre."),
-   ("Guide des ablutions et de la prière", "Pas à pas, avec les différences entre les écoles."),
-   ("Hajj et Omra", "Les rites jour par jour, les invocations et les lieux saints."),
-   ("Jeûne et Ramadan", "Votre plan de jeûne, les jeûnes surérogatoires, les heures du suhour et de l’iftar."),
-   ("Calendrier hégirien", "Mois et fêtes islamiques, avec confirmation de l’observation du croissant."),
-   ("Zakat", "Un guide clair et un calculateur au cours du jour de l’or et de l’argent."),
-   ("Mosquées à proximité", "Un atlas intégré d’environ 130 000 mosquées, utilisable hors ligne, complété par OpenStreetMap."),
-   ("Et aussi", "Suivi des prières, 99 Noms d’Allah, histoires des prophètes, tasbih, mode menstrues, widgets, sauvegarde et restauration, et 35 langues."),
+   ('Horaires de prière', '26 méthodes de calcul, choisies automatiquement selon votre pays, Asr hanafite ou majoritaire, et chaque prière réglable à la minute.'),
+   ('Adhan', 'Plusieurs voix de muezzins et un adhan spécial pour Fajr, affiché en plein écran sur l’écran verrouillé, avec les invocations après l’adhan.'),
+   ('Vérification de l’adhan', 'Indique ce qui bloque l’adhan sur votre téléphone (notifications, alarmes, économie de batterie, Ne pas déranger) et comment le corriger.'),
+   ('Rappels et mode silencieux', 'Un rappel avant chaque prière, et le téléphone en silencieux pendant la prière si vous le souhaitez.'),
+   ('Compte à rebours', 'Le temps restant avant la prochaine prière, à la seconde, sur l’écran d’accueil.'),
+   ('Horaires du mois', 'Les horaires de tout le mois, à consulter ou enregistrer en PDF.'),
+   ('Suivi des prières', 'Marquez chaque prière comme accomplie, en groupe ou à la mosquée, avec le regroupement des prières pour le voyageur.'),
+   ('Conseils de voyage', 'Loin de chez vous, Asil vous rappelle le raccourcissement et le regroupement des prières selon les écoles.'),
+   ('Qibla', 'Boussole et carte vers la Kaaba, calculées sur le téléphone.'),
+   ('Le Mushaf', 'Le Coran dans sa mise en page, en plusieurs lectures : Hafs, Warsh et d’autres.'),
+   ('Traductions du Coran', 'Des traductions dans de nombreuses langues et le sens mot à mot.'),
+   ('Tafsir', 'Plusieurs livres de tafsir en arabe et dans d’autres langues, verset par verset.'),
+   ('Tajwid', 'Les couleurs du tajwid avec leur légende.'),
+   ('Signets et khatma', 'Gardez votre page, et un plan de khatma qui compte votre part du jour.'),
+   ('Adhkar', 'Matin et soir, après la prière, avant le sommeil et bien d’autres, avec compteurs, rappels et Hisn al-Muslim.'),
+   ('Invocations', 'Les invocations « Rabbana » du Coran et des invocations pour chaque occasion.'),
+   ('Hadith', 'Recueils de hadiths avec recherche, favoris et votre propre liste de hadiths courts à apprendre.'),
+   ('Les 99 Noms d’Allah', 'Chaque Nom avec son sens, sur de belles cartes.'),
+   ('Histoires des prophètes', 'Les histoires des prophètes en 27 langues, chapitre par chapitre.'),
+   ('Guide des ablutions et de la prière', 'Pas à pas en images, avec les différences entre les écoles.'),
+   ('Hajj et Omra', 'Les rites jour par jour, les invocations, les miqat et les lieux saints en photos.'),
+   ('Jeûne et Ramadan', 'Votre plan de jeûne, les jeûnes surérogatoires, et les heures du suhour et de l’iftar.'),
+   ('Calendrier hégirien', 'L’année mois par mois, les fêtes islamiques, tous les noms arabes des mois, et la confirmation du croissant.'),
+   ('Convertisseur de dates', 'De l’hégirien au grégorien et inversement.'),
+   ('Zakat', 'Un guide clair et un calculateur au cours du jour de l’or et de l’argent.'),
+   ('Mosquées à proximité', 'Un atlas intégré d’environ 130 000 mosquées, hors ligne, sur une carte, complété par OpenStreetMap.'),
+   ('Tasbih', 'Un compteur de dhikr, qui peut aussi compter avec les touches de volume.'),
+   ('Mode menstrues', 'Met en pause les rappels et le suivi des prières pendant les menstrues, avec son guide.'),
+   ('Widgets', '8 widgets d’écran d’accueil : prochaine prière, la journée, date hégirienne, jeûne, tasbih, mosquée, adhkar et plus, et une tuile de réglages rapides.'),
+   ('Thèmes et saisons', 'Plusieurs apparences, et des thèmes qui changent d’eux-mêmes pour le Ramadan, les Aïds et les autres jours bénis.'),
+   ('36 langues', 'Changez de langue depuis n’importe quelle page en restant sur la même page.'),
+   ('Taille du texte', 'Une même taille de texte pour le Coran, les adhkar, les hadiths et les histoires, facile à agrandir.'),
+   ('Sauvegarde et restauration', 'Enregistrez vos données dans un fichier et restaurez-les sur un nouveau téléphone, Android ou iPhone.'),
   ],
   "priv_h": "Confidentialité par conception",
   "priv": "Ni compte, ni publicité, ni statistiques. Les horaires et la qibla sont calculés sur votre téléphone, et vos réglages et votre suivi des prières ne le quittent jamais.",
@@ -81,25 +123,46 @@ ASIL = {
   "intro": "يجمع «أصيل» في تطبيق هادئ ومتقن ما يحتاجه المسلم كل يوم: مواقيت صلاة دقيقة مع الأذان، والقبلة، والمصحف، والأذكار والأدعية، وأدلة واضحة للعبادات على مختلف المذاهب. كل شيء يُحسب على هاتفك، وبياناتك تبقى فيه.",
   "feat_h": "ماذا تجد في أصيل",
   "features": [
-   ("مواقيت الصلاة والأذان", "جميع طرق الحساب ومذاهب العصر، مع ضبط كل صلاة بالدقيقة، وأصوات أذان وتذكيرات، وفحص يبيّن لك ما يمنع الأذان في هاتفك."),
-   ("القبلة", "بوصلة وخريطة نحو الكعبة، تُحسب على الهاتف."),
-   ("القرآن الكريم", "مصحف بترتيب الصفحات، وعدة روايات (حفص وورش وغيرهما)، وترجمات بلغات كثيرة، وتفسير، وعلامات، وخطة ختمة."),
-   ("الأذكار والأدعية", "أذكار الصباح والمساء وبعد الصلاة وقبل النوم وغيرها، مع العدّاد والتذكير."),
-   ("الحديث", "كتب الحديث مع البحث والمفضلة، وقائمتك الخاصة من الأحاديث القصيرة للحفظ."),
-   ("دليل الوضوء والصلاة", "خطوة بخطوة، مع بيان الخلاف بين المذاهب."),
-   ("الحج والعمرة", "المناسك يوماً بيوم، والأدعية، والأماكن المقدسة."),
-   ("الصيام ورمضان", "خطة صيامك، وصيام التطوع، وأوقات السحور والإفطار."),
-   ("التقويم الهجري", "الأشهر والمناسبات الإسلامية، مع تأكيد رؤية الهلال."),
-   ("الزكاة", "دليل واضح وحاسبة بسعر الذهب والفضة لليوم."),
-   ("المساجد القريبة", "أطلس مدمج لنحو 130 ألف مسجد يعمل دون إنترنت، تكمّله بيانات OpenStreetMap."),
-   ("والمزيد", "متابعة الصلوات، وأسماء الله الحسنى، وقصص الأنبياء، والتسبيح، ووضع الحيض، والودجات، والنسخ الاحتياطي والاسترجاع، و35 لغة."),
+   ('مواقيت الصلاة', '26 طريقة حساب تُختار تلقائياً حسب بلدك، وعصر حنفي أو الجمهور، وضبط كل صلاة بالدقيقة.'),
+   ('الأذان', 'أصوات عدة مؤذنين وأذان خاص للفجر، يظهر بملء الشاشة على الهاتف المقفل، مع أدعية ما بعد الأذان.'),
+   ('فحص الأذان', 'يبيّن لك ما يمنع الأذان في هاتفك (الإشعارات، المنبهات، توفير البطارية، عدم الإزعاج) وطريقة إصلاحه.'),
+   ('التذكير والوضع الصامت', 'تذكير قبل كل صلاة، وتحويل الهاتف إلى الصامت أثناء الصلاة إن شئت.'),
+   ('العدّ التنازلي', 'الوقت المتبقي للصلاة القادمة بالثانية في الصفحة الرئيسية.'),
+   ('إمساكية الشهر', 'مواقيت الشهر كاملاً للعرض أو الحفظ بصيغة PDF.'),
+   ('متابعة الصلوات', 'سجّل كل صلاة: أُدّيت، في جماعة أو في المسجد، مع الجمع للمسافر.'),
+   ('نصائح السفر', 'إذا كنت بعيداً عن بلدك يذكّرك أصيل بالقصر والجمع حسب المذاهب.'),
+   ('القبلة', 'بوصلة وخريطة نحو الكعبة، تُحسب على الهاتف.'),
+   ('المصحف', 'القرآن بترتيب صفحات المصحف، بعدة روايات: حفص وورش وغيرهما.'),
+   ('ترجمات القرآن', 'ترجمات بلغات كثيرة ومعاني الكلمات كلمة كلمة.'),
+   ('التفسير', 'عدة كتب تفسير بالعربية وبلغات أخرى، آية آية.'),
+   ('التجويد', 'ألوان التجويد مع دليلها.'),
+   ('العلامات والختمة', 'احفظ موضع قراءتك، وخطة ختمة تحسب وردك اليومي.'),
+   ('الأذكار', 'أذكار الصباح والمساء وبعد الصلاة وقبل النوم وغيرها كثير، مع العدّاد والتذكير وحصن المسلم.'),
+   ('الأدعية', 'أدعية «ربنا» من القرآن وأدعية لكل مناسبة.'),
+   ('الحديث', 'كتب الحديث مع البحث والمفضلة، وقائمتك الخاصة من الأحاديث القصيرة للحفظ.'),
+   ('أسماء الله الحسنى', 'كل اسم مع معناه، في بطاقات جميلة.'),
+   ('قصص الأنبياء', 'قصص الأنبياء بـ27 لغة، فصلاً فصلاً.'),
+   ('دليل الوضوء والصلاة', 'خطوة بخطوة بالصور، مع بيان الخلاف بين المذاهب.'),
+   ('الحج والعمرة', 'المناسك يوماً بيوم، والأدعية، والمواقيت، والأماكن المقدسة بالصور.'),
+   ('الصيام ورمضان', 'خطة صيامك، وصيام التطوع، وأوقات السحور والإفطار.'),
+   ('التقويم الهجري', 'السنة شهراً شهراً، والمناسبات الإسلامية، وكل تسميات الأشهر العربية، وتأكيد رؤية الهلال.'),
+   ('محوّل التاريخ', 'من الهجري إلى الميلادي وبالعكس.'),
+   ('الزكاة', 'دليل واضح وحاسبة بسعر الذهب والفضة لليوم.'),
+   ('المساجد القريبة', 'أطلس مدمج لنحو 130 ألف مسجد يعمل دون إنترنت، على خريطة، تكمّله بيانات OpenStreetMap.'),
+   ('التسبيح', 'عدّاد للذكر، يعدّ أيضاً بأزرار الصوت.'),
+   ('وضع الحيض', 'يوقف تذكير الصلوات ومتابعتها أثناء الحيض، مع دليله.'),
+   ('الودجات', '8 ودجات للشاشة الرئيسية: الصلاة القادمة، اليوم، التاريخ الهجري، الصيام، التسبيح، المسجد، الأذكار وغيرها، مع زر في الإعدادات السريعة.'),
+   ('المظاهر والمواسم', 'عدة مظاهر للتطبيق، وثيمات تتغير وحدها في رمضان والعيدين وسائر الأيام المباركة.'),
+   ('36 لغة', 'غيّر اللغة من أي صفحة وابقَ في الصفحة نفسها.'),
+   ('حجم الخط', 'حجم خط موحّد للقرآن والأذكار والحديث والقصص، يسهل تكبيره.'),
+   ('النسخ الاحتياطي والاسترجاع', 'احفظ بياناتك في ملف واسترجعها على هاتف جديد، أندرويد أو آيفون.'),
   ],
   "priv_h": "الخصوصية في أساس التصميم",
   "priv": "لا حساب ولا إعلانات ولا إحصاءات. تُحسب المواقيت والقبلة على هاتفك، وإعداداتك وسجل صلواتك لا يغادرانه أبداً.",
  },
 }
 
-# Privacy policy: list of (heading, [paragraphs]). Facts checked against the app code (v1.0.8).
+# Privacy policy: list of (heading, [paragraphs]). Facts checked against the app code (v1.1.1).
 PRIVACY = {
  "en": ("Privacy Policy", [
   ("In short", [
@@ -114,14 +177,14 @@ PRIVACY = {
    "<li><b>Maps:</b> map images are downloaded from OpenStreetMap on Android and from Apple Maps on iPhone, for the area shown on screen.</li>"
    "<li><b>Zakat prices:</b> today’s gold and silver prices are downloaded from a public exchange-rate file (currency-api, served by jsDelivr and Cloudflare). Only the currency you chose is requested; no position is sent.</li>"
    "<li><b>New version check:</b> when Asil opens, it asks Google Play (Android) or the App Store (iPhone) whether a newer version exists, and reads a small public file on this site (akayamo.github.io/asil/update.json). Nothing about you is sent.</li>"
-   "<li><b>Donations:</b> the donate button opens Ko-fi (or, where offered on iPhone, Apple’s in-app purchase).</li></ul>",
+   "<li><b>Tips:</b> the donate button in the app opens the payment sheet of Google Play (Android) or the App Store (iPhone).</li></ul>",
    "Like any internet request, these services see your IP address. No name, identifier or other personal data is sent. Their own privacy policies apply."]),
   ("Notifications", [
    "The adhan and reminders are scheduled on the phone itself. No notification goes through a server."]),
   ("Backups", [
    "A backup is a file you save yourself, wherever you choose. Asil never uploads it. Your phone’s own system backup (Google or iCloud) may include the app’s data in your personal account, as for any app."]),
   ("Donations", [
-   "Donations are voluntary and unlock nothing. They are handled by Ko-fi, or by Apple on iPhone where tips are offered in the app. Asil and Akayamo receive no card or bank details."]),
+   "Donations are voluntary and unlock nothing. In the app they are paid through Google Play or the App Store; on this website, through Ko-fi. Asil and Akayamo receive no card or bank details, and those services’ own privacy policies apply."]),
   ("Permissions", [
    "<ul><li><b>Location (optional):</b> your city and the Qibla, on the phone only.</li>"
    "<li><b>Notifications:</b> the adhan and reminders.</li>"
@@ -150,14 +213,14 @@ PRIVACY = {
    "<li><b>Cartes :</b> les images de carte sont téléchargées depuis OpenStreetMap sur Android et Apple Plans sur iPhone, pour la zone affichée.</li>"
    "<li><b>Cours de la zakat :</b> le cours du jour de l’or et de l’argent est téléchargé depuis un fichier public de taux de change (currency-api, servi par jsDelivr et Cloudflare). Seule la devise choisie est demandée ; aucune position n’est envoyée.</li>"
    "<li><b>Nouvelle version :</b> à l’ouverture, Asil demande à Google Play (Android) ou à l’App Store (iPhone) s’il existe une version plus récente, et lit un petit fichier public de ce site (akayamo.github.io/asil/update.json). Rien vous concernant n’est envoyé.</li>"
-   "<li><b>Dons :</b> le bouton de don ouvre Ko-fi (ou, lorsqu’il est proposé sur iPhone, l’achat intégré d’Apple).</li></ul>",
+   "<li><b>Dons :</b> le bouton de don de l’application ouvre la fenêtre de paiement de Google Play (Android) ou de l’App Store (iPhone).</li></ul>",
    "Comme pour toute requête internet, ces services voient votre adresse IP. Aucun nom, identifiant ou autre donnée personnelle n’est envoyé. Leurs propres politiques de confidentialité s’appliquent."]),
   ("Notifications", [
    "L’adhan et les rappels sont programmés sur le téléphone lui-même. Aucune notification ne passe par un serveur."]),
   ("Sauvegardes", [
    "Une sauvegarde est un fichier que vous enregistrez vous-même, où vous voulez. Asil ne l’envoie jamais. La sauvegarde système de votre téléphone (Google ou iCloud) peut inclure les données de l’application dans votre compte personnel, comme pour toute application."]),
   ("Dons", [
-   "Les dons sont volontaires et ne débloquent rien. Ils sont traités par Ko-fi, ou par Apple sur iPhone lorsque des pourboires sont proposés dans l’application. Asil et Akayamo ne reçoivent aucune donnée bancaire."]),
+   "Les dons sont volontaires et ne débloquent rien. Dans l’application, ils sont payés via Google Play ou l’App Store ; sur ce site, via Ko-fi. Asil et Akayamo ne reçoivent aucune donnée bancaire, et les politiques de confidentialité de ces services s’appliquent."]),
   ("Autorisations", [
    "<ul><li><b>Localisation (facultative) :</b> votre ville et la qibla, sur le téléphone uniquement.</li>"
    "<li><b>Notifications :</b> l’adhan et les rappels.</li>"
@@ -186,14 +249,14 @@ PRIVACY = {
    "<li><b>الخرائط:</b> تُنزَّل صور الخريطة من OpenStreetMap على Android ومن Apple Maps على iPhone، للمنطقة المعروضة على الشاشة.</li>"
    "<li><b>أسعار الزكاة:</b> يُنزَّل سعر الذهب والفضة لليوم من ملف عام لأسعار الصرف (currency-api عبر jsDelivr وCloudflare). يُطلب فقط سعر العملة التي اخترتها، ولا يُرسل أي موقع.</li>"
    "<li><b>التحقق من وجود نسخة جديدة:</b> عند فتح أصيل يسأل Google Play (أندرويد) أو App Store (آيفون) عن وجود نسخة أحدث، ويقرأ ملفًا عامًا صغيرًا على هذا الموقع (akayamo.github.io/asil/update.json). لا يُرسل أي شيء عنك.</li>"
-   "<li><b>التبرع:</b> زر التبرع يفتح Ko-fi (أو الشراء داخل التطبيق من Apple حيث يُعرض على iPhone).</li></ul>",
+   "<li><b>التبرع:</b> زر التبرع في التطبيق يفتح نافذة الدفع الخاصة بـ Google Play (أندرويد) أو App Store (آيفون).</li></ul>",
    "كما في أي اتصال بالإنترنت، ترى هذه الخدمات عنوان IP الخاص بك. لا يُرسل أي اسم أو معرّف أو بيان شخصي آخر، وتسري عليها سياسات الخصوصية الخاصة بها."]),
   ("الإشعارات", [
    "الأذان والتذكيرات مبرمجة على الهاتف نفسه، ولا يمر أي إشعار عبر خادم."]),
   ("النسخ الاحتياطي", [
    "النسخة الاحتياطية ملف تحفظه بنفسك حيث تشاء، ولا يرفعه أصيل إلى أي مكان. وقد يشمل النسخ الاحتياطي التلقائي لنظام هاتفك (Google أو iCloud) بيانات التطبيق في حسابك الشخصي، كما في أي تطبيق."]),
   ("التبرعات", [
-   "التبرعات اختيارية ولا تفتح أي ميزة. تتم عبر Ko-fi، أو عبر Apple على iPhone حيث تُعرض داخل التطبيق. لا يصل إلى أصيل ولا إلى Akayamo أي بيان بنكي أو بيانات بطاقة."]),
+   "التبرعات اختيارية ولا تفتح أي ميزة. داخل التطبيق تتم عبر Google Play أو App Store، وعلى هذا الموقع عبر Ko-fi. لا يصل إلى أصيل ولا إلى Akayamo أي بيان بنكي أو بيانات بطاقة، وتسري سياسات الخصوصية الخاصة بتلك الخدمات."]),
   ("الأذونات", [
    "<ul><li><b>الموقع (اختياري):</b> لتحديد مدينتك والقبلة، على الهاتف فقط.</li>"
    "<li><b>الإشعارات:</b> الأذان والتذكيرات.</li>"
@@ -253,7 +316,7 @@ TERMS = {
    "Asil is free, with no ads and no subscription. It is provided as is, without any warranty.",
    "Prayer times are calculated from astronomical formulas and the method you choose. When in doubt, check them with your local mosque.",
    "The religious content comes from the sources listed in the app. It helps learning and remembrance but does not replace a qualified scholar, and the schools of thought may differ. Translations are not official.",
-   "Donations are voluntary, unlock nothing and are handled by Ko-fi, or by Apple on iPhone where tips are offered in the app.",
+   "Donations are voluntary and unlock nothing. In the app they are handled by Google Play or the App Store; on this website, by Ko-fi.",
    "Akayamo is not liable for any loss arising from the use of the app, such as an adhan blocked by the phone’s settings.",
    "Using the app means you accept these terms. They may change with new versions of the app; the current version is always on this page.",
    f"Contact: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>"]),
@@ -263,7 +326,7 @@ TERMS = {
    "Asil est gratuit, sans publicité ni abonnement. Il est fourni tel quel, sans aucune garantie.",
    "Les horaires sont calculés par des formules astronomiques et la méthode que vous choisissez. En cas de doute, vérifiez auprès de votre mosquée.",
    "Le contenu religieux provient des sources citées dans l’application. Il aide à apprendre et à se rappeler d’Allah mais ne remplace pas un savant qualifié, et les écoles peuvent diverger. Les traductions ne sont pas officielles.",
-   "Les dons sont volontaires, ne débloquent rien et sont traités par Ko-fi, ou par Apple sur iPhone lorsque des pourboires sont proposés dans l’application.",
+   "Les dons sont volontaires et ne débloquent rien. Dans l’application, ils sont traités par Google Play ou l’App Store ; sur ce site, par Ko-fi.",
    "Akayamo n’est pas responsable des dommages liés à l’usage de l’application, comme un adhan bloqué par les réglages du téléphone.",
    "Utiliser l’application vaut acceptation de ces conditions, qui peuvent évoluer avec les nouvelles versions ; la version en vigueur est toujours sur cette page.",
    f"Contact : <a href=\"mailto:{EMAIL}\">{EMAIL}</a>"]),
@@ -273,9 +336,42 @@ TERMS = {
    "أصيل مجاني، بلا إعلانات ولا اشتراك. يُقدَّم كما هو دون أي ضمان.",
    "تُحسب مواقيت الصلاة بمعادلات فلكية وبالطريقة التي تختارها. عند الشك تحقّق منها مع مسجدك.",
    "المحتوى الديني مأخوذ من المصادر المذكورة في التطبيق. هو عون على التعلّم والذكر ولا يغني عن عالم مؤهل، وقد تختلف المذاهب. والترجمات غير رسمية.",
-   "التبرعات اختيارية، لا تفتح أي ميزة، وتتم عبر Ko-fi، أو عبر Apple على iPhone حيث تُعرض داخل التطبيق.",
+   "التبرعات اختيارية ولا تفتح أي ميزة. داخل التطبيق تتم عبر Google Play أو App Store، وعلى هذا الموقع عبر Ko-fi.",
    "لا تتحمل Akayamo مسؤولية أي ضرر ناتج عن استعمال التطبيق، كأذان منعته إعدادات الهاتف.",
    "استعمالك للتطبيق قبولٌ لهذه الشروط، وقد تتغير مع الإصدارات الجديدة، والنسخة السارية موجودة دائماً في هذه الصفحة.",
    f"للتواصل: <a href=\"mailto:{EMAIL}\">{EMAIL}</a>"]),
  ]),
 }
+
+KOFI = "https://ko-fi.com/akayamo"
+
+# Donation page (Ko-fi). Lives on the website only: the app itself never links to a payment method other than
+# Google Play / App Store (Play payments policy, App Store 3.1.1).
+DONATE = {
+ "en": ("Support Asil", [
+  ("", [
+   "Asil is free, with no ads and no subscription, and it will stay that way. It is built and maintained by Akayamo, an independent developer.",
+   "If the app helps you and you wish to support its development (new features, translations, content review), you can make a voluntary donation through Ko-fi, by card or PayPal.",
+   f"<p><a class=\"btn\" href=\"{KOFI}\" target=\"_blank\" rel=\"noopener\">Donate with Ko-fi</a></p>",
+   "A donation is voluntary and unlocks nothing: every feature of Asil is free for everyone. Ko-fi handles the payment; Akayamo receives no card or bank details.",
+   "May Allah reward you for your support."]),
+ ]),
+ "fr": ("Soutenir Asil", [
+  ("", [
+   "Asil est gratuit, sans publicité ni abonnement, et le restera. Il est conçu et maintenu par Akayamo, développeur indépendant.",
+   "Si l’application vous aide et que vous souhaitez soutenir son développement (nouvelles fonctions, traductions, relecture des contenus), vous pouvez faire un don volontaire via Ko-fi, par carte ou PayPal.",
+   f"<p><a class=\"btn\" href=\"{KOFI}\" target=\"_blank\" rel=\"noopener\">Faire un don avec Ko-fi</a></p>",
+   "Un don est volontaire et ne débloque rien : toutes les fonctions d’Asil sont gratuites pour tous. Ko-fi traite le paiement ; Akayamo ne reçoit aucune donnée bancaire.",
+   "Qu’Allah vous récompense pour votre soutien."]),
+ ]),
+ "ar": ("ادعم أصيل", [
+  ("", [
+   "أصيل مجاني، بلا إعلانات ولا اشتراك، وسيبقى كذلك. يصمّمه ويطوّره Akayamo، وهو مطوّر مستقل.",
+   "إن كان التطبيق يفيدك وأحببت دعم تطويره (ميزات جديدة، ترجمات، مراجعة المحتوى)، يمكنك التبرع تطوعاً عبر Ko-fi بالبطاقة أو PayPal.",
+   f"<p><a class=\"btn\" href=\"{KOFI}\" target=\"_blank\" rel=\"noopener\">تبرّع عبر Ko-fi</a></p>",
+   "التبرع اختياري ولا يفتح أي ميزة: كل ميزات أصيل مجانية للجميع. تتولى Ko-fi عملية الدفع، ولا يصل إلى Akayamo أي بيان بنكي أو بيانات بطاقة.",
+   "جزاك الله خيراً على دعمك."]),
+ ]),
+}
+
+DEV = {'en': ('Always growing', 'Asil is in continuous development: new content and improvements come with each version. We look forward to your feedback and your ideas for other useful Islamic content, so that everything a Muslim needs is gathered in one app.'), 'fr': ('En développement continu', 'Asil est en développement continu : chaque version apporte de nouveaux contenus et des améliorations. Nous attendons vos remarques et vos idées d’autres contenus islamiques utiles, pour réunir dans une seule application tout ce dont un musulman a besoin.'), 'ar': ('في تطوير مستمر', 'أصيل في مرحلة تطوير متواصلة: كل إصدار يأتي بمحتوى جديد وتحسينات. ننتظر ملاحظاتكم واقتراحاتكم لأي إضافات أخرى من المحتوى الإسلامي المفيد، ليجتمع كل ما يحتاجه المسلم في تطبيق واحد.')}
